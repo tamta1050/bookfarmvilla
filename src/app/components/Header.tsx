@@ -25,14 +25,18 @@ export function Header() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <div className="flex items-center gap-3 cursor-pointer group">
-            <BFVLogo scrolled={scrolled} />
+            <img
+  src="/logo.png"
+  alt="Bookfarmvilla"
+  className="h-12 w-auto"
+/>
             <div className="flex flex-col leading-tight">
               <span
                 className={`text-xl font-bold tracking-tight transition-colors ${
                   scrolled ? "text-[#0F172A]" : "text-white"
                 }`}
               >
-                BookFarmVilla
+                Bookfarmvilla
               </span>
               <span
                 className={`text-[10px] font-medium tracking-widest uppercase transition-colors ${

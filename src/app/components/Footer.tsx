@@ -35,22 +35,36 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <BFVLogoSmall />
+            <div className="flex items-center gap-3">
+  <img
+    src="/logo.png"
+    alt="BookFarmVilla"
+    className="h-12 w-auto"
+  />
+  <div>
+    <p className="text-white font-bold text-lg">
+      Bookfarmvilla
+    </p>
+    <p className="text-green-400 text-[10px] tracking-widest uppercase">
+      Farmhouses · Villas · Wedding Lawns
+    </p>
+  </div>
+</div>
             <p className="text-gray-400 text-sm leading-relaxed mt-5 mb-6 max-w-xs">
               India's premier farmhouse, villa, and wedding venue booking platform. Discover extraordinary stays and create unforgettable memories.
             </p>
             <div className="flex flex-col gap-2 text-sm text-gray-400 mb-6">
               <div className="flex items-center gap-2">
                 <MapPin size={14} className="text-[#2EAD45] shrink-0" />
-                <span>Mumbai, Maharashtra, India</span>
+                <span>Dwarka, New Delhi, India</span>
               </div>
               <div className="flex items-center gap-2">
                 <Phone size={14} className="text-[#2EAD45] shrink-0" />
-                <span>+91 98765 43210</span>
+                <span>+91 87663 67427</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail size={14} className="text-[#2EAD45] shrink-0" />
-                <span>hello@bookfarmvilla.com</span>
+                <span>bookfarmvilla@gmail.com</span>
               </div>
             </div>
             {/* Social icons */}
