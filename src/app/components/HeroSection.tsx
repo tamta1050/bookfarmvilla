@@ -66,11 +66,11 @@ export function HeroSection() {
             {/* Location */}
             <div className="flex-1 flex items-center gap-3 bg-white rounded-xl px-4 py-3 min-w-0">
               <MapPin size={20} className="text-[#2EAD45] shrink-0" />
-              <div className="flex-1 text-left min-w-0">
+              <div className="flex-1 min-w-0">
                 <p className="text-xs text-gray-400 font-medium mb-0.5">Location</p>
                 <input
                   className="w-full text-sm font-medium text-gray-800 outline-none bg-transparent placeholder-gray-400"
-                  placeholder="Delhi"
+                  placeholder="Where do you want to go?"
                   value={location}
                   onChange={(e) => setLocation(e.target.value)}
                 />
@@ -82,7 +82,7 @@ export function HeroSection() {
             {/* Check In */}
             <div className="flex-1 flex items-center gap-3 bg-white rounded-xl px-4 py-3">
               <Calendar size={20} className="text-[#2EAD45] shrink-0" />
-              <div className="flex-1 text-left">
+              <div className="flex-1">
                 <p className="text-xs text-gray-400 font-medium mb-0.5">Check In</p>
                 <input
                   type="date"
@@ -98,7 +98,7 @@ export function HeroSection() {
             {/* Check Out */}
             <div className="flex-1 flex items-center gap-3 bg-white rounded-xl px-4 py-3">
               <Calendar size={20} className="text-[#2EAD45] shrink-0" />
-              <div className="flex-1 text-left">
+              <div className="flex-1">
                 <p className="text-xs text-gray-400 font-medium mb-0.5">Check Out</p>
                 <input
                   type="date"
@@ -114,7 +114,7 @@ export function HeroSection() {
             {/* Guests */}
             <div className="flex-1 flex items-center gap-3 bg-white rounded-xl px-4 py-3">
               <Users size={20} className="text-[#2EAD45] shrink-0" />
-              <div className="flex-1 text-left">
+              <div className="flex-1">
                 <p className="text-xs text-gray-400 font-medium mb-0.5">Guests</p>
                 <select
                   className="w-full text-sm font-medium text-gray-800 outline-none bg-transparent"
